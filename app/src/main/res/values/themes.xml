@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.ExpenseTracker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorPrimaryDark">@color/color_primary_dark</item>
+        <item name="colorAccent">@color/color_primary</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_header</item>
+
+        <!-- Make TextInputLayout visible on dark background -->
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurface">@color/bg_card</item>
+        <item name="colorControlNormal">@color/text_muted</item>
+        <item name="colorControlActivated">@color/color_primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+
+        <!-- Chip style -->
+        <item name="chipStyle">@style/MMUChipStyle</item>
+    </style>
+
+    <!-- Custom Chip to match dark theme -->
+    <style name="MMUChipStyle" parent="Widget.MaterialComponents.Chip.Filter">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="chipBackgroundColor">@color/bg_card</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+
+</resources>

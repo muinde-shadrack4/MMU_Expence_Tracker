@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MMU Expense Tracker</string>
+
+    <!-- Bottom nav labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_transactions">Transactions</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_reports">Reports</string>
+
+    <!-- Expense categories -->
+    <string-array name="expense_categories">
+        <item>Food &amp; Dining</item>
+        <item>Transport</item>
+        <item>Housing / Rent</item>
+        <item>Entertainment</item>
+        <item>Shopping</item>
+        <item>Health</item>
+        <item>Education</item>
+        <item>Utilities</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Income categories -->
+    <string-array name="income_categories">
+        <item>Salary / Allowance</item>
+        <item>Freelance</item>
+        <item>HELB / Loan</item>
+        <item>Gift</item>
+        <item>Other Income</item>
+    </string-array>
+
+    <!-- Recurring frequencies -->
+    <string-array name="frequencies">
+        <item>Daily</item>
+        <item>Weekly</item>
+        <item>Monthly</item>
+    </string-array>
+</resources>
